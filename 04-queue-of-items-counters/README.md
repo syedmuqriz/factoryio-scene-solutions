@@ -13,7 +13,7 @@ Beginner
 ## Software
 
 - TIA Portal V16
-- SIMATIC S7-1500 (software controller target in simulation)
+- SIMATIC S7-1500, CPU 1516-3 PN/DP (simulated)
 - S7-PLCSIM Advanced, over the Siemens PLCSIM Virtual Ethernet Adapter
 - Factory I/O
 - Factory I/O driver: Siemens S7-1200/1500
