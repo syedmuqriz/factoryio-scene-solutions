@@ -3,7 +3,7 @@
 Read this file first in a new session. Continue from the next open step.
 
 **Now:** Step 2 done for scenes 03 to 21: designed, built, compiled with 0 errors, committed on the local branch `build-scenes`. Scene 03 passed all tests.
-**Next:** BREAK 2: test and record scene 12, then the next scenes in order.
+**Next:** BREAK 2: test and record scene 13, then the next scenes in order.
 
 | No | Scene | Designed | Built | Compiled | Tested | Recorded | Pushed |
 |---|---|---|---|---|---|---|---|
@@ -18,7 +18,7 @@ Read this file first in a new session. Continue from the next open step.
 | 09 | Sorting by Weight | yes | yes | yes | yes | yes | yes |
 | 10 | Pick & Place (Basic) | yes | yes | yes | yes | yes | yes |
 | 11 | Elevator (Basic) | yes | yes | yes | yes | yes | yes |
-| 12 | Assembler | yes | yes | yes | - | - | - |
+| 12 | Assembler | yes | yes | yes | yes | yes | yes |
 | 13 | Sorting Station | yes | yes | yes | - | - | - |
 | 14 | Sorting by Height (Advanced) | yes | yes | yes | - | - | - |
 | 15 | Elevator (Advanced) | yes | yes | yes | - | - | - |
