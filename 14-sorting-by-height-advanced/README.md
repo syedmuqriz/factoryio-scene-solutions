@@ -351,6 +351,8 @@ Network 26: Button lights
 
 ![Demo](docs/demo.gif)
 
+The clip plays at 1.5 times the real speed.
+
 ## How to Run
 
 1. In TIA Portal V16, use **Project -> Retrieve** and select the `.zap16` archive in `tia/`.

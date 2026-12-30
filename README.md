@@ -59,7 +59,9 @@ The `.factoryio` scene files are **not included**. The 21 scenes are built-in co
 
 ## Known gaps
 
-- All 21 scenes are done.
+- All 21 scenes are done. Scenes 03 to 21 have a test list with results in `TESTS.md`.
+- Scene 08: one pallet jam in the first run has no known cause. It did not come back in the later tests. See its `TESTS.md`.
+- Scene 02: the comments of the tags `Conveyor` and `FIO_Running` are swapped in the tag table.
 - Difficulty bands (01-04 Beginner, 05-12 Intermediate, 13-21 Advanced) were assigned by hand, not taken from Factory I/O.
 
 ## License

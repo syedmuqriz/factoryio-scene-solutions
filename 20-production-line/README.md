@@ -219,6 +219,8 @@ Network 10: Other exit conveyors
 
 ![Demo](docs/demo.gif)
 
+The clip plays at 2 times the real speed.
+
 ## How to Run
 
 1. In TIA Portal V16, use **Project -> Retrieve** and select the `.zap16` archive in `tia/`.

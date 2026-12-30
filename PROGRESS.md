@@ -2,8 +2,8 @@
 
 Read this file first in a new session. Continue from the next open step.
 
-**Now:** Step 2 done for scenes 03 to 21: designed, built, compiled with 0 errors, committed on the local branch `build-scenes`. Scene 03 passed all tests.
-**Next:** BREAK 2: test and record scene 19, then the next scenes in order.
+**Now:** All scenes 03 to 21 are built, tested, recorded and pushed.
+**Next:** nothing open. See the open points below.
 
 | No | Scene | Designed | Built | Compiled | Tested | Recorded | Pushed |
 |---|---|---|---|---|---|---|---|
@@ -51,3 +51,5 @@ Read this file first in a new session. Continue from the next open step.
 ## Open points
 
 - Scene 02 tag table: the comments of `Conveyor` and `FIO_Running` are swapped.
+- Scene 08: one pallet jam in the first run has no known cause. Not seen again in the later tests.
+- 2026-12-31: Demo GIFs are 30 s or shorter. Longer cycles play faster, the README of the scene gives the speed.
