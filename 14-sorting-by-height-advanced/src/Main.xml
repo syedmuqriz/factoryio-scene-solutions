@@ -1,0 +1,460 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Document>
+  <Engineering version="V16" />
+  <DocumentInfo>
+    <Created>2026-12-30T13:23:54.9830842Z</Created>
+    <ExportSetting>WithDefaults</ExportSetting>
+    <InstalledProducts>
+      <Product>
+        <DisplayName>Totally Integrated Automation Portal</DisplayName>
+        <DisplayVersion>V16</DisplayVersion>
+      </Product>
+      <OptionPackage>
+        <DisplayName>TIA Portal Version Control Interface</DisplayName>
+        <DisplayVersion>V16</DisplayVersion>
+      </OptionPackage>
+      <OptionPackage>
+        <DisplayName>TIA Portal Openness</DisplayName>
+        <DisplayVersion>V16</DisplayVersion>
+      </OptionPackage>
+      <OptionPackage>
+        <DisplayName>TIA Portal Teamcenter Gateway</DisplayName>
+        <DisplayVersion>V16</DisplayVersion>
+      </OptionPackage>
+      <Product>
+        <DisplayName>SINAMICS Startdrive Advanced</DisplayName>
+        <DisplayVersion>V16</DisplayVersion>
+      </Product>
+      <OptionPackage>
+        <DisplayName>SINAMICS Startdrive G130, G150, S120, S150, SINAMICS MV, S210</DisplayName>
+        <DisplayVersion>V16</DisplayVersion>
+      </OptionPackage>
+      <OptionPackage>
+        <DisplayName>SINAMICS Startdrive G110M, G120, G120C, G120D, G120P</DisplayName>
+        <DisplayVersion>V16</DisplayVersion>
+      </OptionPackage>
+      <Product>
+        <DisplayName>STEP 7 Professional</DisplayName>
+        <DisplayVersion>V16</DisplayVersion>
+      </Product>
+      <OptionPackage>
+        <DisplayName>STEP 7 Safety</DisplayName>
+        <DisplayVersion>V16</DisplayVersion>
+      </OptionPackage>
+      <Product>
+        <DisplayName>WinCC Professional</DisplayName>
+        <DisplayVersion>V16</DisplayVersion>
+      </Product>
+    </InstalledProducts>
+  </DocumentInfo>
+  <SW.Blocks.OB ID="0">
+    <AttributeList>
+      <AutoNumber>true</AutoNumber>
+      <HeaderAuthor />
+      <HeaderFamily />
+      <HeaderName />
+      <HeaderVersion>0.1</HeaderVersion>
+      <Interface><Sections xmlns="http://www.siemens.com/automation/Openness/SW/Interface/v4">
+  <Section Name="Input">
+    <Member Name="Initial_Call" Datatype="Bool" Accessibility="Public" Informative="true">
+      <Comment>
+        <MultiLanguageText Lang="en-US">Initial call of this OB</MultiLanguageText>
+      </Comment>
+    </Member>
+    <Member Name="Remanence" Datatype="Bool" Accessibility="Public" Informative="true">
+      <Comment>
+        <MultiLanguageText Lang="en-US">=True, if remanent data are available</MultiLanguageText>
+      </Comment>
+    </Member>
+  </Section>
+  <Section Name="Temp" />
+  <Section Name="Constant" />
+</Sections></Interface>
+      <IsIECCheckEnabled>false</IsIECCheckEnabled>
+      <MemoryLayout>Optimized</MemoryLayout>
+      <Name>Main</Name>
+      <Number>1</Number>
+      <ProgrammingLanguage>LAD</ProgrammingLanguage>
+      <SecondaryType>ProgramCycle</SecondaryType>
+      <SetENOAutomatically>false</SetENOAutomatically>
+    </AttributeList>
+    <ObjectList>
+      <MultilingualText ID="1" CompositionName="Comment">
+        <ObjectList>
+          <MultilingualTextItem ID="2" CompositionName="Items">
+            <AttributeList>
+              <Culture>en-US</Culture>
+              <Text>Scene 14 Sorting by Height (Advanced). A turntable sends low loads left and high loads right.</Text>
+            </AttributeList>
+          </MultilingualTextItem>
+        </ObjectList>
+      </MultilingualText>
+      <SW.Blocks.CompileUnit ID="3" CompositionName="CompileUnits">
+        <AttributeList>
+          <NetworkSource><FlgNet xmlns="http://www.siemens.com/automation/Openness/SW/NetworkSource/FlgNet/v4">
+  <Parts>
+    <Access Scope="GlobalVariable" UId="21">
+      <Symbol>
+        <Component Name="At entry" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="22">
+      <Symbol>
+        <Component Name="Low box" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="23">
+      <Symbol>
+        <Component Name="High box" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="24">
+      <Symbol>
+        <Component Name="At turntable entry" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="25">
+      <Symbol>
+        <Component Name="At load position" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="26">
+      <Symbol>
+        <Component Name="At unload position" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="27">
+      <Symbol>
+        <Component Name="At front" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="28">
+      <Symbol>
+        <Component Name="At right entry" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="29">
+      <Symbol>
+        <Component Name="At left entry" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="30">
+      <Symbol>
+        <Component Name="At right exit" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="31">
+      <Symbol>
+        <Component Name="At left exit" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="32">
+      <Symbol>
+        <Component Name="Start" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="33">
+      <Symbol>
+        <Component Name="Reset" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="34">
+      <Symbol>
+        <Component Name="Stop" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="35">
+      <Symbol>
+        <Component Name="Emergency stop" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="36">
+      <Symbol>
+        <Component Name="Auto" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="37">
+      <Symbol>
+        <Component Name="FIO_Running" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="38">
+      <Symbol>
+        <Component Name="Feeder conveyor" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="39">
+      <Symbol>
+        <Component Name="Entry conveyor" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="40">
+      <Symbol>
+        <Component Name="Load" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="41">
+      <Symbol>
+        <Component Name="Unload" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="42">
+      <Symbol>
+        <Component Name="Turn" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="43">
+      <Symbol>
+        <Component Name="Left conveyor" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="44">
+      <Symbol>
+        <Component Name="Right conveyor" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="45">
+      <Symbol>
+        <Component Name="Green indicator" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="46">
+      <Symbol>
+        <Component Name="Yellow indicator" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="47">
+      <Symbol>
+        <Component Name="Red indicator" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="48">
+      <Symbol>
+        <Component Name="Start light" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="49">
+      <Symbol>
+        <Component Name="Reset light" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="50">
+      <Symbol>
+        <Component Name="Stop light" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="51">
+      <Symbol>
+        <Component Name="Counter" />
+      </Symbol>
+    </Access>
+    <Call UId="52">
+      <CallInfo Name="FB_SortByHeightAdv" BlockType="FB">
+        <Instance Scope="GlobalVariable" UId="53">
+          <Component Name="DB_SortByHeightAdv" />
+        </Instance>
+        <Parameter Name="AtEntry" Section="Input" Type="Bool" />
+        <Parameter Name="LowBox" Section="Input" Type="Bool" />
+        <Parameter Name="HighBox" Section="Input" Type="Bool" />
+        <Parameter Name="AtTurntableEntry" Section="Input" Type="Bool" />
+        <Parameter Name="AtLoadPosition" Section="Input" Type="Bool" />
+        <Parameter Name="AtUnloadPosition" Section="Input" Type="Bool" />
+        <Parameter Name="AtFront" Section="Input" Type="Bool" />
+        <Parameter Name="AtRightEntry" Section="Input" Type="Bool" />
+        <Parameter Name="AtLeftEntry" Section="Input" Type="Bool" />
+        <Parameter Name="AtRightExit" Section="Input" Type="Bool" />
+        <Parameter Name="AtLeftExit" Section="Input" Type="Bool" />
+        <Parameter Name="Start" Section="Input" Type="Bool" />
+        <Parameter Name="Reset" Section="Input" Type="Bool" />
+        <Parameter Name="Stop" Section="Input" Type="Bool" />
+        <Parameter Name="EmergencyStop" Section="Input" Type="Bool" />
+        <Parameter Name="Auto" Section="Input" Type="Bool" />
+        <Parameter Name="FIORunning" Section="Input" Type="Bool" />
+        <Parameter Name="FeederConveyor" Section="Output" Type="Bool" />
+        <Parameter Name="EntryConveyor" Section="Output" Type="Bool" />
+        <Parameter Name="Load" Section="Output" Type="Bool" />
+        <Parameter Name="Unload" Section="Output" Type="Bool" />
+        <Parameter Name="Turn" Section="Output" Type="Bool" />
+        <Parameter Name="LeftConveyor" Section="Output" Type="Bool" />
+        <Parameter Name="RightConveyor" Section="Output" Type="Bool" />
+        <Parameter Name="GreenIndicator" Section="Output" Type="Bool" />
+        <Parameter Name="YellowIndicator" Section="Output" Type="Bool" />
+        <Parameter Name="RedIndicator" Section="Output" Type="Bool" />
+        <Parameter Name="StartLight" Section="Output" Type="Bool" />
+        <Parameter Name="ResetLight" Section="Output" Type="Bool" />
+        <Parameter Name="StopLight" Section="Output" Type="Bool" />
+        <Parameter Name="Counter" Section="Output" Type="DInt" />
+      </CallInfo>
+    </Call>
+  </Parts>
+  <Wires>
+    <Wire UId="54">
+      <Powerrail />
+      <NameCon UId="52" Name="en" />
+    </Wire>
+    <Wire UId="55">
+      <IdentCon UId="21" />
+      <NameCon UId="52" Name="AtEntry" />
+    </Wire>
+    <Wire UId="56">
+      <IdentCon UId="22" />
+      <NameCon UId="52" Name="LowBox" />
+    </Wire>
+    <Wire UId="57">
+      <IdentCon UId="23" />
+      <NameCon UId="52" Name="HighBox" />
+    </Wire>
+    <Wire UId="58">
+      <IdentCon UId="24" />
+      <NameCon UId="52" Name="AtTurntableEntry" />
+    </Wire>
+    <Wire UId="59">
+      <IdentCon UId="25" />
+      <NameCon UId="52" Name="AtLoadPosition" />
+    </Wire>
+    <Wire UId="60">
+      <IdentCon UId="26" />
+      <NameCon UId="52" Name="AtUnloadPosition" />
+    </Wire>
+    <Wire UId="61">
+      <IdentCon UId="27" />
+      <NameCon UId="52" Name="AtFront" />
+    </Wire>
+    <Wire UId="62">
+      <IdentCon UId="28" />
+      <NameCon UId="52" Name="AtRightEntry" />
+    </Wire>
+    <Wire UId="63">
+      <IdentCon UId="29" />
+      <NameCon UId="52" Name="AtLeftEntry" />
+    </Wire>
+    <Wire UId="64">
+      <IdentCon UId="30" />
+      <NameCon UId="52" Name="AtRightExit" />
+    </Wire>
+    <Wire UId="65">
+      <IdentCon UId="31" />
+      <NameCon UId="52" Name="AtLeftExit" />
+    </Wire>
+    <Wire UId="66">
+      <IdentCon UId="32" />
+      <NameCon UId="52" Name="Start" />
+    </Wire>
+    <Wire UId="67">
+      <IdentCon UId="33" />
+      <NameCon UId="52" Name="Reset" />
+    </Wire>
+    <Wire UId="68">
+      <IdentCon UId="34" />
+      <NameCon UId="52" Name="Stop" />
+    </Wire>
+    <Wire UId="69">
+      <IdentCon UId="35" />
+      <NameCon UId="52" Name="EmergencyStop" />
+    </Wire>
+    <Wire UId="70">
+      <IdentCon UId="36" />
+      <NameCon UId="52" Name="Auto" />
+    </Wire>
+    <Wire UId="71">
+      <IdentCon UId="37" />
+      <NameCon UId="52" Name="FIORunning" />
+    </Wire>
+    <Wire UId="72">
+      <NameCon UId="52" Name="FeederConveyor" />
+      <IdentCon UId="38" />
+    </Wire>
+    <Wire UId="73">
+      <NameCon UId="52" Name="EntryConveyor" />
+      <IdentCon UId="39" />
+    </Wire>
+    <Wire UId="74">
+      <NameCon UId="52" Name="Load" />
+      <IdentCon UId="40" />
+    </Wire>
+    <Wire UId="75">
+      <NameCon UId="52" Name="Unload" />
+      <IdentCon UId="41" />
+    </Wire>
+    <Wire UId="76">
+      <NameCon UId="52" Name="Turn" />
+      <IdentCon UId="42" />
+    </Wire>
+    <Wire UId="77">
+      <NameCon UId="52" Name="LeftConveyor" />
+      <IdentCon UId="43" />
+    </Wire>
+    <Wire UId="78">
+      <NameCon UId="52" Name="RightConveyor" />
+      <IdentCon UId="44" />
+    </Wire>
+    <Wire UId="79">
+      <NameCon UId="52" Name="GreenIndicator" />
+      <IdentCon UId="45" />
+    </Wire>
+    <Wire UId="80">
+      <NameCon UId="52" Name="YellowIndicator" />
+      <IdentCon UId="46" />
+    </Wire>
+    <Wire UId="81">
+      <NameCon UId="52" Name="RedIndicator" />
+      <IdentCon UId="47" />
+    </Wire>
+    <Wire UId="82">
+      <NameCon UId="52" Name="StartLight" />
+      <IdentCon UId="48" />
+    </Wire>
+    <Wire UId="83">
+      <NameCon UId="52" Name="ResetLight" />
+      <IdentCon UId="49" />
+    </Wire>
+    <Wire UId="84">
+      <NameCon UId="52" Name="StopLight" />
+      <IdentCon UId="50" />
+    </Wire>
+    <Wire UId="85">
+      <NameCon UId="52" Name="Counter" />
+      <IdentCon UId="51" />
+    </Wire>
+  </Wires>
+</FlgNet></NetworkSource>
+          <ProgrammingLanguage>LAD</ProgrammingLanguage>
+        </AttributeList>
+        <ObjectList>
+          <MultilingualText ID="4" CompositionName="Comment">
+            <ObjectList>
+              <MultilingualTextItem ID="5" CompositionName="Items">
+                <AttributeList>
+                  <Culture>en-US</Culture>
+                  <Text>Every cycle.
+Gives the scene inputs to the FB and writes its outputs to the scene.
+All logic of the scene is in one block.</Text>
+                </AttributeList>
+              </MultilingualTextItem>
+            </ObjectList>
+          </MultilingualText>
+          <MultilingualText ID="6" CompositionName="Title">
+            <ObjectList>
+              <MultilingualTextItem ID="7" CompositionName="Items">
+                <AttributeList>
+                  <Culture>en-US</Culture>
+                  <Text>Call FB_SortByHeightAdv</Text>
+                </AttributeList>
+              </MultilingualTextItem>
+            </ObjectList>
+          </MultilingualText>
+        </ObjectList>
+      </SW.Blocks.CompileUnit>
+      <MultilingualText ID="8" CompositionName="Title">
+        <ObjectList>
+          <MultilingualTextItem ID="9" CompositionName="Items">
+            <AttributeList>
+              <Culture>en-US</Culture>
+              <Text>Main Program Sweep (Cycle)</Text>
+            </AttributeList>
+          </MultilingualTextItem>
+        </ObjectList>
+      </MultilingualText>
+    </ObjectList>
+  </SW.Blocks.OB>
+</Document>

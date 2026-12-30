@@ -28,7 +28,7 @@ Plain S7-PLCSIM is not enough: the Factory I/O driver connects over Ethernet, an
 | 11 | Elevator (Basic) | Intermediate | Done | [11-elevator-basic](11-elevator-basic/) |
 | 12 | Assembler | Intermediate | Done | [12-assembler](12-assembler/) |
 | 13 | Sorting Station | Advanced | Done | [13-sorting-station](13-sorting-station/) |
-| 14 | Sorting by Height (Advanced) | Advanced | Not started | [14-sorting-by-height-advanced](14-sorting-by-height-advanced/) |
+| 14 | Sorting by Height (Advanced) | Advanced | Done | [14-sorting-by-height-advanced](14-sorting-by-height-advanced/) |
 | 15 | Elevator (Advanced) | Advanced | Not started | [15-elevator-advanced](15-elevator-advanced/) |
 | 16 | Pick & Place XYZ | Advanced | Not started | [16-pick-and-place-xyz](16-pick-and-place-xyz/) |
 | 17 | Assembler (Analog) | Advanced | Not started | [17-assembler-analog](17-assembler-analog/) |
@@ -59,7 +59,7 @@ The `.factoryio` scene files are **not included**. The 21 scenes are built-in co
 
 ## Known gaps
 
-- Scenes 01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13 are done. The other 8 are marked **Not started** here until they pass their scene test.
+- Scenes 01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14 are done. The other 7 are marked **Not started** here until they pass their scene test.
 - Difficulty bands (01-04 Beginner, 05-12 Intermediate, 13-21 Advanced) were assigned by hand, not taken from Factory I/O.
 
 ## License
