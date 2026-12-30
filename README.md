@@ -19,7 +19,7 @@ Plain S7-PLCSIM is not enough: the Factory I/O driver connects over Ethernet, an
 | 02 | 2 - From A to B (Set and Reset) | Beginner | Done | [02-from-a-to-b-set-reset](02-from-a-to-b-set-reset/) |
 | 03 | 3 - Filling Tank (Timers) | Beginner | Done | [03-filling-tank-timers](03-filling-tank-timers/) |
 | 04 | 4 - Queue of Items (Counters) | Beginner | Done | [04-queue-of-items-counters](04-queue-of-items-counters/) |
-| 05 | Buffer Station | Intermediate | Not started | [05-buffer-station](05-buffer-station/) |
+| 05 | Buffer Station | Intermediate | Done | [05-buffer-station](05-buffer-station/) |
 | 06 | Converge Station | Intermediate | Not started | [06-converge-station](06-converge-station/) |
 | 07 | Separating Station | Intermediate | Not started | [07-separating-station](07-separating-station/) |
 | 08 | Sorting by Height (Basic) | Intermediate | Not started | [08-sorting-by-height-basic](08-sorting-by-height-basic/) |
@@ -59,7 +59,7 @@ The `.factoryio` scene files are **not included**. The 21 scenes are built-in co
 
 ## Known gaps
 
-- Scenes 01, 02, 03, 04 are done. The other 17 are marked **Not started** here until they pass their scene test.
+- Scenes 01, 02, 03, 04, 05 are done. The other 16 are marked **Not started** here until they pass their scene test.
 - Difficulty bands (01-04 Beginner, 05-12 Intermediate, 13-21 Advanced) were assigned by hand, not taken from Factory I/O.
 
 ## License
