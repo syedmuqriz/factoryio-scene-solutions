@@ -3,7 +3,7 @@
 Read this file first in a new session. Continue from the next open step.
 
 **Now:** Step 2 done for scenes 03 to 21: designed, built, compiled with 0 errors, committed on the local branch `build-scenes`. Scene 03 passed all tests.
-**Next:** BREAK 2: test and record scene 20, then the next scenes in order.
+**Next:** BREAK 2: test and record scene 21, then the next scenes in order.
 
 | No | Scene | Designed | Built | Compiled | Tested | Recorded | Pushed |
 |---|---|---|---|---|---|---|---|
@@ -26,7 +26,7 @@ Read this file first in a new session. Continue from the next open step.
 | 17 | Assembler (Analog) | yes | yes | yes | yes | yes | yes |
 | 18 | Level Control | yes | yes | yes | yes | yes | yes |
 | 19 | Palletizer | yes | yes | yes | yes | yes | yes |
-| 20 | Production Line | yes | yes | yes | - | - | - |
+| 20 | Production Line | yes | yes | yes | yes | yes | yes |
 | 21 | Automated Warehouse | yes | yes | yes | - | - | - |
 
 ## Pattern of scenes 01 and 02

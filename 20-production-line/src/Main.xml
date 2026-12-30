@@ -1,0 +1,410 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Document>
+  <Engineering version="V16" />
+  <DocumentInfo>
+    <Created>2026-12-30T15:44:22.2268748Z</Created>
+    <ExportSetting>WithDefaults</ExportSetting>
+    <InstalledProducts>
+      <Product>
+        <DisplayName>Totally Integrated Automation Portal</DisplayName>
+        <DisplayVersion>V16</DisplayVersion>
+      </Product>
+      <OptionPackage>
+        <DisplayName>TIA Portal Version Control Interface</DisplayName>
+        <DisplayVersion>V16</DisplayVersion>
+      </OptionPackage>
+      <OptionPackage>
+        <DisplayName>TIA Portal Openness</DisplayName>
+        <DisplayVersion>V16</DisplayVersion>
+      </OptionPackage>
+      <OptionPackage>
+        <DisplayName>TIA Portal Teamcenter Gateway</DisplayName>
+        <DisplayVersion>V16</DisplayVersion>
+      </OptionPackage>
+      <Product>
+        <DisplayName>SINAMICS Startdrive Advanced</DisplayName>
+        <DisplayVersion>V16</DisplayVersion>
+      </Product>
+      <OptionPackage>
+        <DisplayName>SINAMICS Startdrive G130, G150, S120, S150, SINAMICS MV, S210</DisplayName>
+        <DisplayVersion>V16</DisplayVersion>
+      </OptionPackage>
+      <OptionPackage>
+        <DisplayName>SINAMICS Startdrive G110M, G120, G120C, G120D, G120P</DisplayName>
+        <DisplayVersion>V16</DisplayVersion>
+      </OptionPackage>
+      <Product>
+        <DisplayName>STEP 7 Professional</DisplayName>
+        <DisplayVersion>V16</DisplayVersion>
+      </Product>
+      <OptionPackage>
+        <DisplayName>STEP 7 Safety</DisplayName>
+        <DisplayVersion>V16</DisplayVersion>
+      </OptionPackage>
+      <Product>
+        <DisplayName>WinCC Professional</DisplayName>
+        <DisplayVersion>V16</DisplayVersion>
+      </Product>
+    </InstalledProducts>
+  </DocumentInfo>
+  <SW.Blocks.OB ID="0">
+    <AttributeList>
+      <AutoNumber>true</AutoNumber>
+      <HeaderAuthor />
+      <HeaderFamily />
+      <HeaderName />
+      <HeaderVersion>0.1</HeaderVersion>
+      <Interface><Sections xmlns="http://www.siemens.com/automation/Openness/SW/Interface/v4">
+  <Section Name="Input">
+    <Member Name="Initial_Call" Datatype="Bool" Accessibility="Public" Informative="true">
+      <Comment>
+        <MultiLanguageText Lang="en-US">Initial call of this OB</MultiLanguageText>
+      </Comment>
+    </Member>
+    <Member Name="Remanence" Datatype="Bool" Accessibility="Public" Informative="true">
+      <Comment>
+        <MultiLanguageText Lang="en-US">=True, if remanent data are available</MultiLanguageText>
+      </Comment>
+    </Member>
+  </Section>
+  <Section Name="Temp" />
+  <Section Name="Constant" />
+</Sections></Interface>
+      <IsIECCheckEnabled>false</IsIECCheckEnabled>
+      <MemoryLayout>Optimized</MemoryLayout>
+      <Name>Main</Name>
+      <Number>1</Number>
+      <ProgrammingLanguage>LAD</ProgrammingLanguage>
+      <SecondaryType>ProgramCycle</SecondaryType>
+      <SetENOAutomatically>false</SetENOAutomatically>
+    </AttributeList>
+    <ObjectList>
+      <MultilingualText ID="1" CompositionName="Comment">
+        <ObjectList>
+          <MultilingualTextItem ID="2" CompositionName="Items">
+            <AttributeList>
+              <Culture>en-US</Culture>
+              <Text>Scene 20 Production Line. Two machining centers make lids and bases.</Text>
+            </AttributeList>
+          </MultilingualTextItem>
+        </ObjectList>
+      </MultilingualText>
+      <SW.Blocks.CompileUnit ID="3" CompositionName="CompileUnits">
+        <AttributeList>
+          <NetworkSource><FlgNet xmlns="http://www.siemens.com/automation/Openness/SW/NetworkSource/FlgNet/v4">
+  <Parts>
+    <Access Scope="GlobalVariable" UId="21">
+      <Symbol>
+        <Component Name="Lids at entry" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="22">
+      <Symbol>
+        <Component Name="Lids center (busy)" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="23">
+      <Symbol>
+        <Component Name="Lids center (has error)" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="24">
+      <Symbol>
+        <Component Name="Lids at exit" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="25">
+      <Symbol>
+        <Component Name="Bases at entry" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="26">
+      <Symbol>
+        <Component Name="Bases center (busy)" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="27">
+      <Symbol>
+        <Component Name="Bases center (has error)" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="28">
+      <Symbol>
+        <Component Name="Bases at exit" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="29">
+      <Symbol>
+        <Component Name="FIO_Running" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="30">
+      <Symbol>
+        <Component Name="Lids raw conveyor" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="31">
+      <Symbol>
+        <Component Name="Lids center (produce lids)" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="32">
+      <Symbol>
+        <Component Name="Lids center (start)" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="33">
+      <Symbol>
+        <Component Name="Lids center (reset)" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="34">
+      <Symbol>
+        <Component Name="Lids center (stop)" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="35">
+      <Symbol>
+        <Component Name="Lids exit conveyor 1" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="36">
+      <Symbol>
+        <Component Name="Lids exit conveyor 2" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="37">
+      <Symbol>
+        <Component Name="Bases raw conveyor" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="38">
+      <Symbol>
+        <Component Name="Bases center (produce lids)" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="39">
+      <Symbol>
+        <Component Name="Bases center (start)" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="40">
+      <Symbol>
+        <Component Name="Bases center (reset)" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="41">
+      <Symbol>
+        <Component Name="Bases center (stop)" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="42">
+      <Symbol>
+        <Component Name="Bases exit conveyor 1" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="43">
+      <Symbol>
+        <Component Name="Bases exit conveyor 2" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="44">
+      <Symbol>
+        <Component Name="Exit conveyor" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="45">
+      <Symbol>
+        <Component Name="Lids counter" />
+      </Symbol>
+    </Access>
+    <Access Scope="GlobalVariable" UId="46">
+      <Symbol>
+        <Component Name="Bases counter" />
+      </Symbol>
+    </Access>
+    <Call UId="47">
+      <CallInfo Name="FB_ProductionLine" BlockType="FB">
+        <Instance Scope="GlobalVariable" UId="48">
+          <Component Name="DB_ProductionLine" />
+        </Instance>
+        <Parameter Name="LidsAtEntry" Section="Input" Type="Bool" />
+        <Parameter Name="LidsCenterBusy" Section="Input" Type="Bool" />
+        <Parameter Name="LidsCenterHasError" Section="Input" Type="Bool" />
+        <Parameter Name="LidsAtExit" Section="Input" Type="Bool" />
+        <Parameter Name="BasesAtEntry" Section="Input" Type="Bool" />
+        <Parameter Name="BasesCenterBusy" Section="Input" Type="Bool" />
+        <Parameter Name="BasesCenterHasError" Section="Input" Type="Bool" />
+        <Parameter Name="BasesAtExit" Section="Input" Type="Bool" />
+        <Parameter Name="FIORunning" Section="Input" Type="Bool" />
+        <Parameter Name="LidsRawConveyor" Section="Output" Type="Bool" />
+        <Parameter Name="LidsCenterProduceLids" Section="Output" Type="Bool" />
+        <Parameter Name="LidsCenterStart" Section="Output" Type="Bool" />
+        <Parameter Name="LidsCenterReset" Section="Output" Type="Bool" />
+        <Parameter Name="LidsCenterStop" Section="Output" Type="Bool" />
+        <Parameter Name="LidsExitConveyor1" Section="Output" Type="Bool" />
+        <Parameter Name="LidsExitConveyor2" Section="Output" Type="Bool" />
+        <Parameter Name="BasesRawConveyor" Section="Output" Type="Bool" />
+        <Parameter Name="BasesCenterProduceLids" Section="Output" Type="Bool" />
+        <Parameter Name="BasesCenterStart" Section="Output" Type="Bool" />
+        <Parameter Name="BasesCenterReset" Section="Output" Type="Bool" />
+        <Parameter Name="BasesCenterStop" Section="Output" Type="Bool" />
+        <Parameter Name="BasesExitConveyor1" Section="Output" Type="Bool" />
+        <Parameter Name="BasesExitConveyor2" Section="Output" Type="Bool" />
+        <Parameter Name="ExitConveyor" Section="Output" Type="Bool" />
+        <Parameter Name="LidsCounter" Section="Output" Type="DInt" />
+        <Parameter Name="BasesCounter" Section="Output" Type="DInt" />
+      </CallInfo>
+    </Call>
+  </Parts>
+  <Wires>
+    <Wire UId="49">
+      <Powerrail />
+      <NameCon UId="47" Name="en" />
+    </Wire>
+    <Wire UId="50">
+      <IdentCon UId="21" />
+      <NameCon UId="47" Name="LidsAtEntry" />
+    </Wire>
+    <Wire UId="51">
+      <IdentCon UId="22" />
+      <NameCon UId="47" Name="LidsCenterBusy" />
+    </Wire>
+    <Wire UId="52">
+      <IdentCon UId="23" />
+      <NameCon UId="47" Name="LidsCenterHasError" />
+    </Wire>
+    <Wire UId="53">
+      <IdentCon UId="24" />
+      <NameCon UId="47" Name="LidsAtExit" />
+    </Wire>
+    <Wire UId="54">
+      <IdentCon UId="25" />
+      <NameCon UId="47" Name="BasesAtEntry" />
+    </Wire>
+    <Wire UId="55">
+      <IdentCon UId="26" />
+      <NameCon UId="47" Name="BasesCenterBusy" />
+    </Wire>
+    <Wire UId="56">
+      <IdentCon UId="27" />
+      <NameCon UId="47" Name="BasesCenterHasError" />
+    </Wire>
+    <Wire UId="57">
+      <IdentCon UId="28" />
+      <NameCon UId="47" Name="BasesAtExit" />
+    </Wire>
+    <Wire UId="58">
+      <IdentCon UId="29" />
+      <NameCon UId="47" Name="FIORunning" />
+    </Wire>
+    <Wire UId="59">
+      <NameCon UId="47" Name="LidsRawConveyor" />
+      <IdentCon UId="30" />
+    </Wire>
+    <Wire UId="60">
+      <NameCon UId="47" Name="LidsCenterProduceLids" />
+      <IdentCon UId="31" />
+    </Wire>
+    <Wire UId="61">
+      <NameCon UId="47" Name="LidsCenterStart" />
+      <IdentCon UId="32" />
+    </Wire>
+    <Wire UId="62">
+      <NameCon UId="47" Name="LidsCenterReset" />
+      <IdentCon UId="33" />
+    </Wire>
+    <Wire UId="63">
+      <NameCon UId="47" Name="LidsCenterStop" />
+      <IdentCon UId="34" />
+    </Wire>
+    <Wire UId="64">
+      <NameCon UId="47" Name="LidsExitConveyor1" />
+      <IdentCon UId="35" />
+    </Wire>
+    <Wire UId="65">
+      <NameCon UId="47" Name="LidsExitConveyor2" />
+      <IdentCon UId="36" />
+    </Wire>
+    <Wire UId="66">
+      <NameCon UId="47" Name="BasesRawConveyor" />
+      <IdentCon UId="37" />
+    </Wire>
+    <Wire UId="67">
+      <NameCon UId="47" Name="BasesCenterProduceLids" />
+      <IdentCon UId="38" />
+    </Wire>
+    <Wire UId="68">
+      <NameCon UId="47" Name="BasesCenterStart" />
+      <IdentCon UId="39" />
+    </Wire>
+    <Wire UId="69">
+      <NameCon UId="47" Name="BasesCenterReset" />
+      <IdentCon UId="40" />
+    </Wire>
+    <Wire UId="70">
+      <NameCon UId="47" Name="BasesCenterStop" />
+      <IdentCon UId="41" />
+    </Wire>
+    <Wire UId="71">
+      <NameCon UId="47" Name="BasesExitConveyor1" />
+      <IdentCon UId="42" />
+    </Wire>
+    <Wire UId="72">
+      <NameCon UId="47" Name="BasesExitConveyor2" />
+      <IdentCon UId="43" />
+    </Wire>
+    <Wire UId="73">
+      <NameCon UId="47" Name="ExitConveyor" />
+      <IdentCon UId="44" />
+    </Wire>
+    <Wire UId="74">
+      <NameCon UId="47" Name="LidsCounter" />
+      <IdentCon UId="45" />
+    </Wire>
+    <Wire UId="75">
+      <NameCon UId="47" Name="BasesCounter" />
+      <IdentCon UId="46" />
+    </Wire>
+  </Wires>
+</FlgNet></NetworkSource>
+          <ProgrammingLanguage>LAD</ProgrammingLanguage>
+        </AttributeList>
+        <ObjectList>
+          <MultilingualText ID="4" CompositionName="Comment">
+            <ObjectList>
+              <MultilingualTextItem ID="5" CompositionName="Items">
+                <AttributeList>
+                  <Culture>en-US</Culture>
+                  <Text>Every cycle.
+Gives the scene inputs to the FB and writes its outputs to the scene.
+All logic of the scene is in one block.</Text>
+                </AttributeList>
+              </MultilingualTextItem>
+            </ObjectList>
+          </MultilingualText>
+          <MultilingualText ID="6" CompositionName="Title">
+            <ObjectList>
+              <MultilingualTextItem ID="7" CompositionName="Items">
+                <AttributeList>
+                  <Culture>en-US</Culture>
+                  <Text>Call FB_ProductionLine</Text>
+                </AttributeList>
+              </MultilingualTextItem>
+            </ObjectList>
+          </MultilingualText>
+        </ObjectList>
+      </SW.Blocks.CompileUnit>
+      <MultilingualText ID="8" CompositionName="Title">
+        <ObjectList>
+          <MultilingualTextItem ID="9" CompositionName="Items">
+            <AttributeList>
+              <Culture>en-US</Culture>
+              <Text>Main Program Sweep (Cycle)</Text>
+            </AttributeList>
+          </MultilingualTextItem>
+        </ObjectList>
+      </MultilingualText>
+    </ObjectList>
+  </SW.Blocks.OB>
+</Document>

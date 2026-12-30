@@ -34,7 +34,7 @@ Plain S7-PLCSIM is not enough: the Factory I/O driver connects over Ethernet, an
 | 17 | Assembler (Analog) | Advanced | Done | [17-assembler-analog](17-assembler-analog/) |
 | 18 | Level Control | Advanced | Done | [18-level-control-pid](18-level-control-pid/) |
 | 19 | Palletizer | Advanced | Done | [19-palletizer](19-palletizer/) |
-| 20 | Production Line | Advanced | Not started | [20-production-line](20-production-line/) |
+| 20 | Production Line | Advanced | Done | [20-production-line](20-production-line/) |
 | 21 | Automated Warehouse | Advanced | Not started | [21-automated-warehouse](21-automated-warehouse/) |
 
 ## Repo Structure
@@ -59,7 +59,7 @@ The `.factoryio` scene files are **not included**. The 21 scenes are built-in co
 
 ## Known gaps
 
-- Scenes 01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19 are done. The other 2 are marked **Not started** here until they pass their scene test.
+- Scenes 01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 are done. The other 1 are marked **Not started** here until they pass their scene test.
 - Difficulty bands (01-04 Beginner, 05-12 Intermediate, 13-21 Advanced) were assigned by hand, not taken from Factory I/O.
 
 ## License
