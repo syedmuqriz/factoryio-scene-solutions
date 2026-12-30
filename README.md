@@ -23,7 +23,7 @@ Plain S7-PLCSIM is not enough: the Factory I/O driver connects over Ethernet, an
 | 06 | Converge Station | Intermediate | Done | [06-converge-station](06-converge-station/) |
 | 07 | Separating Station | Intermediate | Done | [07-separating-station](07-separating-station/) |
 | 08 | Sorting by Height (Basic) | Intermediate | Done | [08-sorting-by-height-basic](08-sorting-by-height-basic/) |
-| 09 | Sorting by Weight | Intermediate | Not started | [09-sorting-by-weight](09-sorting-by-weight/) |
+| 09 | Sorting by Weight | Intermediate | Done | [09-sorting-by-weight](09-sorting-by-weight/) |
 | 10 | Pick & Place (Basic) | Intermediate | Not started | [10-pick-and-place-basic](10-pick-and-place-basic/) |
 | 11 | Elevator (Basic) | Intermediate | Not started | [11-elevator-basic](11-elevator-basic/) |
 | 12 | Assembler | Intermediate | Not started | [12-assembler](12-assembler/) |
@@ -59,7 +59,7 @@ The `.factoryio` scene files are **not included**. The 21 scenes are built-in co
 
 ## Known gaps
 
-- Scenes 01, 02, 03, 04, 05, 06, 07, 08 are done. The other 13 are marked **Not started** here until they pass their scene test.
+- Scenes 01, 02, 03, 04, 05, 06, 07, 08, 09 are done. The other 12 are marked **Not started** here until they pass their scene test.
 - Difficulty bands (01-04 Beginner, 05-12 Intermediate, 13-21 Advanced) were assigned by hand, not taken from Factory I/O.
 
 ## License
