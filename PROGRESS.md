@@ -3,14 +3,14 @@
 Read this file first in a new session. Continue from the next open step.
 
 **Now:** Step 2 done for scenes 03 to 21: designed, built, compiled with 0 errors, committed on the local branch `build-scenes`. Scene 03 passed all tests.
-**Next:** BREAK 2: test and record scene 04, then the next scenes in order.
+**Next:** BREAK 2: test and record scene 05, then the next scenes in order.
 
 | No | Scene | Designed | Built | Compiled | Tested | Recorded | Pushed |
 |---|---|---|---|---|---|---|---|
 | 01 | 1 - From A to B | yes | yes | not checked in this job | not checked in this job | yes | yes |
 | 02 | 2 - From A to B (Set and Reset) | yes | yes | not checked in this job | not checked in this job | yes | yes |
 | 03 | 3 - Filling Tank (Timers) | yes | yes | yes | yes | yes | yes |
-| 04 | 4 - Queue of Items (Counters) | yes | yes | yes | - | - | - |
+| 04 | 4 - Queue of Items (Counters) | yes | yes | yes | yes | yes | yes |
 | 05 | Buffer Station | yes | yes | yes | - | - | - |
 | 06 | Converge Station | yes | yes | yes | - | - | - |
 | 07 | Separating Station | yes | yes | yes | - | - | - |
